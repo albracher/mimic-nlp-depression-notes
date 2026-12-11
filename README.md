@@ -42,7 +42,7 @@ I started in Colab with BigQuery but kept getting disconnected, so I moved every
 
 ## Files
 * `mimic_nlp_local.ipynb`: the full pipeline
-* `slides.pdf`: the presentation
+* `slides`: the presentation
 
 ## Notes/Food for Thought
 * Everything is case-sensitive: I would put stuff in lowercase for next time: right now "Depression" and "depression" are two diff. words.
